@@ -1,0 +1,359 @@
+<p align="center"><img src="assets/hexsight-mark.svg" width="72" alt="HexSight"></p>
+
+<h3 align="center">HexSight changelog</h3>
+<p align="center">Everything that shipped, day by day.</p>
+
+<p align="center"><a href="https://hexsight.app"><b>hexsight.app</b></a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/hexsight">npm</a> &nbsp;·&nbsp; <a href="https://x.com/hexsightapp">X @hexsightapp</a></p>
+
+---
+
+292 changes merged between Nov 12 and Nov 29, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+
+### Nov 29, 2026
+
+- Launch buyers: same-block and first-second buyers on Solana
+- Coin Review score engine: gates pull down, range for unchecked parts
+- Coin holders: leave out pools and lockers, read every Solana coin
+
+### Nov 28, 2026
+
+- Prove you own your site: one DNS line or one small file
+- Code history check for coins: how the code was built, from GitHub
+- Watch hexsight.app instead of hexsight.vercel.app
+- Fix CLI launch problems: honest grades, git settings, missed keys
+- Link the HexSight X account and move links to hexsight.app
+
+### Nov 27, 2026
+
+- Solana pool lock check: are the LP tokens burned, locked or in a wallet
+- Coin card: caution for empty coins, neutral website notes
+- Site score follows the problem list, last checks match the report
+- Sell test for Robinhood Chain and Solana coins
+- Rings check: "Read my wallet" says coming soon
+- App README: list the Tool check and the Unpack coin lookup
+- Unpack page: paste a message, see each link and coin read
+
+### Nov 25, 2026
+
+- Unpack, step 2: look up one coin address on the server
+- Tool check: closing an account is not a freeze of your funds
+- Scam check names common crypto scam scripts
+- Scam check spots crypto look-alike sites
+- Catch bare wallet keys: Solana keys proven by math, hex keys after key names
+- Unpack, step 1: on-device reader for pasted posts
+- Tool check, step 4: footer, sitemap, crypto report link and AI assistant tool
+- Tool check, step 3: the /tool page
+- README: how skipped work goes live in one deploy
+
+### Nov 24, 2026
+
+- Rings leak check, step 3: "Read my wallet" on the page
+- Privacy Rings door on the home page, footer link and sitemap
+- Tool check, step 2: read a tool's own pages, and the /api/toolcheck route
+- Before-you-act check: hold when the domain's age is unknown, refuse unknown actions
+- Site check: never grade a block page, and no score when the page was not read
+- Rings leak check, step 2: wallet reader logic, no page yet
+- Coin check: no green rows when data is missing
+- Coin check: stop calling real coins like USDC and BONK copycats
+- Built on Rings? check: flag fake Privacy Rings claims in site and coin checks
+
+### Nov 23, 2026
+
+- Tool check, step 1: the reader that answers the four questions
+- Page reads say where they ended and keep letters whole
+- npx hexsight checks lists what every check looks for
+- Rings leak check, step 1: check your plan, answered on your device
+- Paste Guard add-on can paste with private info hidden
+- Rings explainer page: what Privacy Rings hides and what it doesn't
+
+### Nov 22, 2026
+
+- Knock starts its test again
+- Add AI features check to npx hexsight
+- Run-at-once test checks the later call really runs
+- Mask and restore private details on /guard
+- Website check reads page code for AI leaks
+- AI bill check knows more AI services
+- Site sends its own security headers
+- Key checks: tighter AWS and URL rules, seed cap that says what it cut
+
+### Nov 21, 2026
+
+- Faster first load: local fonts, static shared files, lazy tabs
+- README matches the product, old files archived
+- Server guards: big bodies get 413, crashes get 500, MCP reads the cache
+- Plain report first, plain labels, copy buttons tell the truth
+- Lens knows wipe, erase and eval, and plug-ins that run a local program
+- Catch numbered seed phrase grids and nine more kinds of keys
+- Site shows only commands people can run today
+- Say why a check was skipped and offer a retry
+- Command line tool: no grade for an empty folder; low findings alone cannot say "Serious problems"
+- Home page links every private tool; search engines may list them
+- Wrong addresses say "page not found"; home page works without script
+- Scam check: catch missed scams, quiet everyday gift card and account lines
+- Tool pages: logo goes home, one shared tools row, softer seal wording
+- Shared links show the real score and band, built from SITE_URL
+- Seed phrase test: draw a phrase without its own hint words
+- Catch a card next to its expiry or CVV, "my social is", and Gemini keys
+- Lookback stops saying "nothing private found" on a partial scan
+- Stop calling real sites like zelle.com fake
+- Clean: stop saying nothing is left when HexSight did not look
+- Remove banned words and tool counts from product text
+- Stop keeping a list of the sites people check
+- Make the test suite pass and run it on every PR
+- Site: install steps point to hexsight 0.4.0 (hold for next batched deploy)
+- Fix a flaky seed phrase test
+- Cleaner page at /clean
+- Scam second opinion page at /scam
+- Scam second opinion rules: names the known tricks in a pasted message, never a verdict
+- Cleaner core: reads hidden data in photos, PDFs and Office files
+- Plug-in lens: what each AI plug-in can reach, in plain words
+- Paste Guard install page at /guard with a download
+- Paste Guard: asks before a key or private number is pasted into an AI chat
+- Lookback reads Claude exports too
+
+### Nov 20, 2026
+
+- Lookback offline copy: one file that works with wifi off
+- Lookback record: a receipt to check again later, and a counts-only share
+- Lookback fixes: what to do now for each kind found
+- Lookback page: a sealed page that reads a ChatGPT export on the device
+- Lookback engine: zip reader, export reader, counts-only report
+- One source of truth: key shapes fold into the detector; /shared/detect.js alias
+- Detect core: seed phrases, wallet key files, cards, SSN
+- Proof check: recheck tries each now-blocked break 5 other ways
+- Knock web page: test your database in the browser
+- Bill Shock: open routes that can run up your AI bill
+- Detonator: a tested runner image for hosting
+- Detonator: say plainly that nothing seen does not clear a site
+- Knock engine: break-in test that runs in a web page
+- Learned the hard way: saved breaks become plain lines in your AI's instruction file
+
+### Nov 19, 2026
+
+- Builder Sweep: keys, GitHub access and AI agents on your whole computer
+- Tamper guard: deleted breaks are put back, looser rule answers are called out
+- Detonator: voices, PDF flag and built-in looking functions
+- Rules vs Reality: a rule sheet per table, checked by the break-in test
+- Agent Reach check: can your AI agent reach your real database or live payment keys?
+- Detonator: hide test-tool names from scam kits
+- Fix guides page: 3 break recipes plus scary email and leaked key
+
+### Nov 18, 2026
+
+- Break-In Replay: watch the last breaks as a short page
+
+### Nov 17, 2026
+
+- hexsight 0.5.0: README for the break-in test and recheck
+- Saved breaks and npx hexsight recheck
+- Break-in test: two fake users try to change and delete each other's rows (local copy only)
+
+### Nov 16, 2026
+
+- Builder tool: honest counts in the fix loop, and a warning when the folder is behind
+- Detonator: warn on pages that stall after connecting
+- Detonator: make the fake wallet look like MetaMask inside
+
+### Nov 15, 2026
+
+- Score: quantum is shown but no longer counts
+- Product check: the coin a site points to, is it real and how long has it traded
+- Site report: the product check block, four plain answers with their proof
+- Product check, part 1: four plain answers with proof, plus fixes to the Real-or-not wording
+- Builder tool: checks for logins and personal info
+- Builder tool: the top grade says 'Nothing serious found', not 'Ready to ship'
+- Builder tool: the fix run. Fix on a side branch, check again, approve once
+
+### Nov 14, 2026
+
+**npm:** `hexsight` 0.1.1, 0.2.0, 0.3.0, 0.3.1, 0.4.0 published.
+
+- Builder tool: owner checks read NestJS servers, and front end requests are not routes
+- Site polish: clearer headlines, stronger top glow, smoother footer fade, highlight box that fits
+- Builder tool: three false alarms gone, and no letter grade on a server it cannot read
+- hexsight 0.4.0: setup kit release
+- Site wording: accuracy fixes and clearer labels
+- Builder tool: no "A, Ready to ship" on code it could not read
+- Setup kit: bring 168 to 173 into main
+- Setup kit: 6 running-well items from the video reviews
+- Setup kit: 9 launch basics from the video reviews
+- Setup kit: 7 checklist items from the video review
+- Setup kit: Claude skill in the same install
+- Setup kit: check again refreshes the checklist
+- Setup kit: ready-made safe pieces (get_piece)
+- Setup kit: start a launch checklist from the plug-in
+- Detonator: test live scam pages and wait while they set up
+- Detonator: make the fake wallet look funded
+- Detonator: probe why live pages show nothing [probe]
+- Two tabs: phone picker and review fixes (goes live)
+- Builders tab: plug HexSight into your AI, scan your project
+- Check tab: Get HexSight's four ways in on the yellow band
+- CLI 0.3.1: move npm's latest to the plug-in release
+- Site: get ready for Railway (visitor address, MCP limits, site link)
+- CLI: free to use, all rights reserved licence from 0.3.0
+- CLI: local plug-in for AI coding tools (hexsight mcp-serve)
+- Link detonator: site routes, switched off
+- Link detonator: the runner on its own
+- AI add-ons: fresh report cards from today's lab run
+
+### Nov 13, 2026
+
+**npm:** `hexsight` 0.1.0 published.
+
+- Report cards: tools in two plain groups
+- White paper 2.2: up to date with today
+- AI add-ons: say the problem, fold the proof and the technical part
+- Your app: label the example, the rail counts and each step
+- Check tab: say what HexSight checks, cut the repeats
+- Your app tab: find, explain, fix, check again
+- Your app tab: real example output, before and after
+- Sign new commits as HexSight
+- hexsight CLI 0.2.0
+- CLI: owner checks for apps that guard data in code (Railway and others)
+- CLI: the two fake users test for Supabase, look only
+- CLI: keys sent to the browser, plus Supabase and AI key shapes
+- CLI: Supabase database rules check (no keys, no connecting)
+- CLI: find, explain, fix, check again
+- Public test set and the lab's score on the add-ons tab
+- Add-ons tab works while the lab is private
+- Lab: daily re-check when a new version ships
+- AI add-ons tab: see what an add-on does before you install it
+- Lab: follow each process's folder for file paths
+- Lab: publish cards for the site, clearer file wording
+- Lab kit: test AI add-ons in a sealed box
+- Small phones: no sideways spill on the ship-check section
+- Home: your last checks use the full moving card
+- Checks wait in the current card, not the old dot map
+- Home: the sample check fills its card
+- Home: the sample check moves
+- Developer panel: clear sections, no overlap
+- Logo: the pupil follows the mouse
+- hexsight 0.1.1: token-free publishing
+- Site: command line tool is live on npm
+- Header: GitHub button next to X
+- Publish workflow: stage first, owner approves on npmjs.com
+- Publish workflow: ready for npm trusted publishing
+- hexsight mcp: the AI tool test suite
+- hexsight CLI: one-click npm publish workflow
+- Home page: Before you ship section for npx hexsight
+- hexsight GitHub Action: check every push and pull request
+- hexsight CLI: AI tool setup check (MCP configs)
+- Roadmap: in progress ring and today's plans
+- hexsight CLI: risky packages check
+- npx hexsight: command line tool, first check (leaked keys)
+- Shorter report on phones
+- Report map: clear problem labels, nothing overflows on phones
+- Home panel: readable sample check instead of the dot map
+- Launch view: Pons coins show up, and the facts fit on phones
+- Flap coins on Robinhood Chain
+- Chain reads: try backup free nodes when one refuses
+- Pons coins: read progress from each coin's own curve
+- Robinhood explorer: clearer client string, and say why a read failed
+- Launchpad coins: say when the name was not read
+- Robinhood Chain as a first-class chain
+- Creator history for pump.fun, and Pons coins on Robinhood Chain
+- Roadmap: Creator history, X chatter and Code review
+- New logo: the Hex lid eye
+- Launchpad coins: read tokens still on a bonding curve
+- Live run: watch each agent work, from real requests
+- Watching shows as started, owner list only
+
+### Nov 12, 2026
+
+- Watching: re-check a short list every 6 hours on GitHub Actions
+- Plug it in: a flow rail beside one tabbed console
+- White paper: new tools and an honest roadmap
+- What's next as a horizon, with honest coming-soon details
+- Domain agent: site history from the Internet Archive
+- Project agent: how a shop takes money
+- Project agent: shop refund pages and security contact file
+- Developer view: a fix prompt for your AI coder
+- Ask-first gate for AI agents (check_before_action)
+- Security agent: wallet approval requests in page code
+- Meet the agents: one screen instead of a long scroll
+- Landing: open with the problem, every number sourced
+- Release: White paper and Developers panel (#72)
+- Release: Agent map with nine agents (#71)
+- Release: AI reviews Coming soon section (#70)
+- Release: Developer and Reviewer views (#69)
+- Release: EVM contract code check (#68)
+- Release: Solana creator powers (#67)
+- Release: Taken-over script hosts and tamper checks (#66)
+- Release: Quality agent (#65)
+- Release: Project agent (#64)
+- Vercel: skip a build when the merge says
+- Docs: white paper and Developers panel catch up
+- Agent map: add the Project and Quality agents
+- Report: Coming soon section for the AI reviews
+- Report: Developer and Reviewer views
+- Token check: is the contract's code public, and can it be swapped?
+- Token check: what the creator of a Solana token can still do
+- Security agent: taken-over script hosts and tamper checks
+- Quality agent with Google's free speed test
+- Project agent and About the project
+- Recently checked: label older saved checks correctly
+- Landing page: two ways to use it, plug it in, what's next
+- Landing page: Meet the agents
+- Clearer layers, severity levels and headers; linked hover
+- Recently checked: wider, hover, worst real problem per card
+- Fill the screen on laptops and wide windows
+- Token copycat check: is this the real token?
+- White paper: show all five live agents and update the roadmap
+- Flag old code libraries with known security bugs
+- What changed since your last check
+- Fix these first: top three problems with the exact line to paste
+- Dot panel is a button only while it shows a check you can open
+- Home diagram shows all seven agents
+- HexSight as an MCP server for Claude and other AI agents
+- Sell test line reads cleanly; repeated public keys count once
+- Token sell test: can you sell it, and what tax does it take
+- Privacy agent (trackers) and a wallet recovery-phrase alarm
+- Domain agent on the report: new map part, score weight, white paper
+- Domain agent (back end): fake email, certificate rules, domain age, look-alikes
+- Score count-up never shows a negative number
+- Dot panel becomes a real site map
+- Pages fill a laptop screen
+- Report leads with a map you can tap
+- Docs and X buttons in the header
+- Site picture falls back to a second free service
+- Token check shows who the token says it is, and its website
+- Agent checks in fewer rows, with no grey holes
+- Fixes sit beside the site map, with the risk in plain words
+- Site report takes the full width, with one score
+- Home page demo report shows the real score
+- Say AI only on the agent that will use it
+- White paper sample computed by the real score
+- Token check: pool facts and an honest not-checked list
+- Every check gets a hard end, and partial results say so
+- Report: say what was not checked
+- Report: the advice line follows the real risk
+- Security agent: stop false alarms
+- Honest home copy and a readable phone search box
+- White paper 2.1: diagrams lead, new look
+- Report: a page with no scripts shows as checked
+- Report redesign: visuals lead, text labels them
+- Report model: one ranked list of problems across every agent
+- White paper 2.0: the agents workflow
+- Swap the price chart preset for a real findings example
+- Security agent: findings in the report
+- Security agent: live endpoint
+- Security agent: the checks, as tested code
+- Make Recently checked compact and never a lonely card
+- Open the sample report in place, not as its own tab
+- Check the sample sites during the build
+- Only count real GitHub account and repo links as a code link
+- Offer the quantum-safe key first in the normal handshake
+- Run on Vercel's free plan
+- Plain error messages, hide the white paper link, hide an empty strip
+- Restyle share cards and make copied links open the share page
+- Hide real names in examples and say the AI review is coming
+- Move Developers to a small panel and add the live agent map
+- Make the home page the AI agents check and add the Example report
+- Use HexSight and $SIGHT everywhere and cut extra tabs
+- Add motion, a phone pass and the first page set
+- Rename the product to HexSight
+- Restyle into one app with the Night look
+- Count named hybrid key exchanges as quantum-safe
+
+<sub>Part of <a href="https://hexsight.app">HexSight</a>, which reads the warning signs for you.</sub>
