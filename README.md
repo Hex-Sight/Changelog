@@ -7,10 +7,42 @@
 
 ---
 
-292 changes merged between Nov 12 and Nov 29, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+324 changes merged between Nov 12 and Nov 29, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
 
 ### Nov 29, 2026
 
+- Coin review: a coin with no pool reads its DexScreener profile links
+- Release notes: fourth deploy of Nov 29
+- Launch card: show a Robinhood test sale the review already ran
+- Coin Review: shared funding on Robinhood Chain
+- Coin review: a curve coin with a market pool says so
+- Sitemap: list every tool page
+- Release notes: third deploy of Nov 29
+- Coin Review: who bought at launch on Robinhood Chain
+- Coin Review: fixes from the live Robinhood run
+- All tools list: every line 10 words or fewer
+- Private pages: All tools link in the header, /tools opens the list
+- Launch card: show curve progress as a percent, not a bare number
+- Coin review: no false X warning, no 'published code' claim
+- Proof note adds detail instead of repeating its label
+- CLI README: link the one-line Action, drop a banned word
+- Coin Review: Robinhood Chain coins get the same review and score
+- Release notes for the November 29 deploy
+- Second check: let the AI helper try to disprove a problem (verify_finding)
+- Home trim: add-on strip moves into All tools, honest sample findings, phone fixes
+- Proof labels on Security agent findings
+- White paper: how a coin is scored, linked from the coin result
+- Count private-looking keys in a checked site's own scripts
+- Coin Review: claims vs proof and code history join the score
+- Catch dependency confusion in package-lock.json
+- Smart home box: a pasted message opens Message check; a coin example chip
+- Coin page: the Score slot shows the Coin Review score and range
+- All tools: every tool in one list, grouped by job
+- Coin Review route: /api/review runs every Solana coin check and scores it
+- Does it all connect: coin, listing, site and socials point at each other
+- Coin Review layout: the answer first, worst problems first, price last
+- Shared funding: were the biggest Solana holders funded by one wallet
+- Honest errors: a lookup that did not answer is never a finding
 - Launch buyers: same-block and first-second buyers on Solana
 - Coin Review score engine: gates pull down, range for unchecked parts
 - Coin holders: leave out pools and lockers, read every Solana coin
