@@ -7,7 +7,26 @@
 
 ---
 
-324 changes merged between Nov 12 and Nov 29, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+340 changes merged between Nov 12 and Nov 30, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+
+### Nov 30, 2026
+
+- X bot: reply text and alt text for the coin card
+- Release notes: December 1 deploy
+- Elysium: on-chain coin read from its node and explorer
+- Pons: show wallets the creator let skip the launch tax
+- Coin Review scores BNB Chain coins
+- Robinhood Chain: flag brand-new big wallets and quick sellers at launch
+- Name same-ticker look-alikes in the Coin Review
+- Coin share link and card: chain, address and day, never a score
+- Flag coins that borrow a well-known website
+- Solana reads try a second free node
+- Share links: never show a score typed into the link
+- Each coin power names its own cap reason
+- AI agents can ask for a Coin Review
+- Builders: a section bar that sticks and marks where you are
+- Coin page: Robinhood Chain coins show the Coin Review score too
+- X bot: coin card maker from HexSight's own Coin Review
 
 ### Nov 29, 2026
 
