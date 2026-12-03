@@ -7,10 +7,46 @@
 
 ---
 
-340 changes merged between Nov 12 and Nov 30, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+370 changes merged between Nov 12 and Dec 2, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+
+### Dec 2, 2026
+
+- Coin card: show the GeckoTerminal website when DexScreener lists none
+
+### Dec 1, 2026
+
+- Adds Project Read: what the project does, claims, copy signs and site health
+- Deploys everything merged since the third December 1 deploy
+- Share pages: a $ sign in a link cannot garble the page
+- Link previews: one PNG picture that X and other apps can show
+- Site check: a paused first read says not checked yet, never could not reach it
+- Shared coin links check the coin on the chain the link names
+- Coin score: leave unknowns open, cap big transfer fees
+- Close private-address gaps and answer %00 paths with 404
+- Phones: header fits 375px, 40px header buttons, 16px boxes
+- Add Privacy and Terms pages and the $SIGHT footer line
+- Page reads get a hard end so a slow trickle cannot hang a check
+- Coin checks: room for about 6 coins a minute, calm card when paused
+- Coin page: Not fully checked when a check could not run
+- Read the real site from links with ?, #, @ and look-alike letters
+- Launch traffic: keep full coin reads, cards and app pages at the edge; HSTS
+- A busy data service reads as 'could not ask', never 'nothing there'
+- Coin review: big coins get their site from GeckoTerminal when DexScreener lists none
 
 ### Nov 30, 2026
 
+- Release notes: third December 1 deploy
+- Seen This Before part 2: keep site kit hashes in the Record and match them
+- Coin card: name, logo and website from the coin's own pool
+- Public Record worker: grade answers on a clock, seal a daily sample
+- X bot: tag reader with the copycat guard for tickers
+- Release notes: second December 1 deploy
+- BNB Chain: big coins get their own website and a sell test
+- Catch more kinds of swappable (proxy) contracts
+- Say "an Orca", not "a Orca"
+- X bot card: show each cap's own label from the review
+- Seen This Before part 1: website kit fingerprints
+- Public Record core: seal answers, grade them later
 - X bot: reply text and alt text for the coin card
 - Release notes: December 1 deploy
 - Elysium: on-chain coin read from its node and explorer
