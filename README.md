@@ -7,10 +7,12 @@
 
 ---
 
-370 changes merged between Nov 12 and Dec 2, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+372 changes merged between Nov 12 and Dec 2, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
 
 ### Dec 2, 2026
 
+- Deploys PRs 372 and 373
+- Lock dates on Robinhood Chain: how much is locked and the exact unlock day
 - Coin card: show the GeckoTerminal website when DexScreener lists none
 
 ### Dec 1, 2026
