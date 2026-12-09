@@ -7,10 +7,82 @@
 
 ---
 
-372 changes merged between Nov 12 and Dec 2, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+429 changes merged between Nov 12 and Dec 9, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+
+### Dec 9, 2026
+
+- Speed and Lookback: big split ChatGPT exports read, tab pages never wait on a cold start, fonts load sooner
+- Builder tools: the project scan reads Firebase rules, leak check and owner proof fixes, scan twice as fast
+- Message tools: catch 25 more crypto scams, Talk shield stops flagging everyday messages, tool and add-on check fixes
+- Site check: fewer false alarms, copycats on free hosting no longer borrow the host's record, faster reads
+- Header tabs: no scroll bar on narrow screens
+- Site check: the agent's 4 of 4 count wraps instead of getting cut off
+- Coin review: the story box's quotes no longer wrap one letter per line
+- Coin review: its history as a timeline, launch, move to a pool, peak, now
+
+### Dec 8, 2026
+
+- Builders: the Live App Leak Check page, with a fix prompt and Check again
+- Coin review: the dev, what they and their wallets hold, and what is locked until when
+- Site check: Next.js known holes, with the one upgrade that closes them
+- Live App Leak Check: read-only database check behind owner proof
+- Coin review: who holds the admin keys, and could a future quantum computer take them
+- Quantum review: Node and Go versions that already get the hybrid handshake, and the ones that don't
+- Site check: warn before Chrome stops accepting P-256 certificate chains on Mar 15, 2027
+- Coin review: what this coin is, from its own words and the post it points to
+- HexSight plugin for Claude Code, and a 3-round cap on the guard hook
+- Payments and wallets check for npx hexsight
+- Most checked coins board in the app, plus a Project report tile
+- Open the app button on the private tool pages
+- Coin review: the big result panel shows the score, not a price dot chart
+
+### Dec 7, 2026
+
+- App band: dark, deeper, honeycomb with flowing light
+- Open the app button in the site header
+- Project report page in the app at /app/report
+- Each app tool gets its own view; Site check runs live inside the app
+- Site check: credit public code found through the site's own GitHub profile
+- HexSight app: every tool in one place at /app
+- HexSight guard: check every AI edit and commit
+- One report for a coin and its site: project_report tool and /api/projectfile
+- Coin review shows real post-quantum work next to quantum talk
+- review_coin and check_site also answer as data in the shared format
+- Coin review hands its coin to the site check; Message check links open in place
+- Shared result format 2: coins, info level, source, evidence and next step
+- Clearer fix for Supabase secret keys, publishable keys stay quiet
+- Is this message a scam? playbook for the online connector
+- Plug-in marks quoted project text as data, never instructions
+- Two Supabase checks learned from Supabase's own checker
+- Pre-launch check playbook for the AI plug-in
+- Protect my wallets: see which pasted wallets already show their public key
+- Coin review checks quantum claims against how the chain works
+- Adds review_quantum to HexSight's AI plug-in
+- Engine for hybrid post-quantum signed reports
+- Adds more post-quantum rules: signing keys, curve libraries, SSH and Go switch-offs
+
+### Dec 5, 2026
+
+- Adds a quantum readiness check to npx hexsight
+- Tested code for three login fixes: password hashing, random tokens, sign-in cookie
+- check_again and finish_fix_run hand back the shared data, with the tested piece
+- Coin review scores Base and Ethereum coins
+- One shared shape for every problem the plug-in hands to an AI
+- Two privacy checks: recordings that save typing, emails sent to analytics
+- fix_plan points to tested code where HexSight has it
+- One name per tool: Coin review, Trading tool check, AI add-on check
+- Adds the Quantum review page under Builders
+- Plug-in docs match the plug-in
+- Removes the developer panel nothing opens
+
+### Dec 4, 2026
+
+- Runs the quantum engine in the browser and reads code from GitHub, a folder or a paste
+- Adds the quantum engine: post-quantum code review, claim check and wallet readiness
 
 ### Dec 2, 2026
 
+- HexSight Talk part 1: scam shield, /talk page and Talk terms
 - Deploys PRs 372 and 373
 - Lock dates on Robinhood Chain: how much is locked and the exact unlock day
 - Coin card: show the GeckoTerminal website when DexScreener lists none
