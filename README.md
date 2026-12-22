@@ -1,7 +1,4 @@
-<p align="center"><img src="assets/hexsight-mark.svg" width="72" alt="HexSight"></p>
-
-<h3 align="center">HexSight changelog</h3>
-<p align="center">Everything that shipped, day by day.</p>
+<a href="https://hexsight.app"><img src="assets/header.png" alt="HexSight changelog. Everything that shipped, day by day." width="100%"></a>
 
 <p align="center"><a href="https://hexsight.app"><b>hexsight.app</b></a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/hexsight">npm</a> &nbsp;·&nbsp; <a href="https://x.com/hexsightapp">X @hexsightapp</a></p>
 
