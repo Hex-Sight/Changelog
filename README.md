@@ -4,10 +4,33 @@
 
 ---
 
-549 changes merged between Nov 12 and Dec 21, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+569 changes merged between Nov 12 and Dec 22, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+
+### Dec 22, 2026
+
+- Stop the dead ends in the check box, Project review and the wallet page
+- Keep the result when someone presses Back
+- Project review is in the Tools menu, the All tools list and the site map
+- Holders: the unknown contract count matches the share beside it
+- Coin check: an address that is not a coin says so, and what to do
+- Small pool: a locked pool is not called easy to drain
+- Coin review: a curve coin, a locker and unread powers stop contradicting themselves
+- Dev box: locks, burns and sends that explain the launch coins are said, not warned about
+- Coin review: one odd wallet no longer reads as holders who cannot sell
+- Coin review: one pool with a false price no longer sets the market cap
+- What am I signing: what it can't read is never called harmless
+- Every HexSight link shows what it opens: a new brand picture and title for Home and each tool
 
 ### Dec 21, 2026
 
+- Project review: a market search that did not answer is not "no coin"
+- Stop waiting when an outside source drops the line
+- Read hostile pages in one pass so one page cannot freeze the server
+- List check: say it tested the connection, not the site
+- Stop calling Stripe's and Uniswap's own sites look-alikes
+- Let the All tools panel close on a phone
+- Stop Home and Builders sliding sideways
+- Show the 404 page instead of an empty screen
 - Clarify Windows download and pass setup for the current release
 - Clarify Windows pass recovery and document the service restore drill
 - Reproduce Windows VPN builds from a fresh checkout and document recovery
