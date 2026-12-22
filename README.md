@@ -7,10 +7,166 @@
 
 ---
 
-429 changes merged between Nov 12 and Dec 9, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+549 changes merged between Nov 12 and Dec 21, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+
+### Dec 21, 2026
+
+- Clarify Windows download and pass setup for the current release
+- Clarify Windows pass recovery and document the service restore drill
+- Reproduce Windows VPN builds from a fresh checkout and document recovery
+- Scale VPN reservations, add WalletConnect and refresh Windows onboarding
+
+### Dec 20, 2026
+
+- Windows VPN early access with account-bound Bitcoin checkout
+- Project review: improve discovery and wallet evidence, fix false zeroes and partial reads
+
+### Dec 19, 2026
+
+- Remove public token ticker and keep the contract address placeholder
+
+### Dec 18, 2026
+
+- Keep public wallet coverage enabled on configured servers
+- Separate signed Solana swaps from deposits in wallet activity
+- Compact token results with Wallets and Checks
+- Pin Builders and terminal setup to hexsight 0.4.1
+- Use shared loading styles for the dashboard, reports and white paper
+- Smooth tool loading, restore logo navigation and correct scanner results
+- Bring privacy tools to the homepage and restore the responsive eye
+
+### Dec 17, 2026
+
+- Refresh the HexSight frontend and compact wave dashboard
+- Blue homepage and Builders with an interactive VPN demo
+
+### Dec 16, 2026
+
+- Recover interrupted VPN payments and show refund health to the owner
+- Recover shared VPN purchases and protect renewals
+- Require signed HTTPS for shared VPN management
+- Keep paid VPN claims available during a sales pause and combine simultaneous retries
+- Verify collected Stripe charges before granting VPN access
+- Keep shared VPN payments in the correct Stripe mode
+
+### Dec 15, 2026
+
+- VPN: owner's server status page
+- VPN page: HexSight's own servers, card checkout inside the page
+- VPN: pass service for HexSight's own servers
+- VPN card on Home: the eye gets its pupil back
+- What am I signing?: paste a wallet request, see who could take what
+- VPN: make the card payment step obvious
+- Protect my wallets: how long could coins sit behind a visible key
+- Protect my wallets: Read the chain for me
+- VPN: pay by card, Apple Pay or Google Pay first
+- VPN: a Lightning QR a phone can read, and the eye gets its pupil
+- VPN Connect button matches the HexSight logo
+- VPN runs on nadanada, Mullvad turned off, and VPN terms
+- VPN works in any browser, and Connect makes the number
+- VPN page: hex faces you, and a way back to HexSight
+- Home on a phone: a cleaner top bar that fits
+- App on a phone: tool view header no longer hidden under the top bar
+- App: a clear way back to the HexSight home page
+- VPN page reads as HexSight's own
+- VPN band on Home
+- VPN page at /vpn
+
+### Dec 14, 2026
+
+- Coin review: peak never before launch, bundle hint adds new info
+- Coin review: launch line says what buyers got and hold now
+- Solana launch reads: newer transaction version, any slot pace
+- Coin review: short view first, each finding once, one sources fold
+- Coin review: clean dev line, fee wallet note, decoded quotes
+- Coin review: refused Solana launch blocks fall through, sold launch shares warn
+- Site: Privacy wording, amber honeycomb glow, short Coin review hint
+- Coin review: Solana reads take turns so launch bundles and snipers get read
+- Red Lab signed reports: post-quantum signatures you can check
+- Red Lab for Solana programs
+- Red Lab attack loop: your AI attacks a copy, writes the fix, and Red Lab checks both
+- Coin review: Robinhood lock and launch reads go first and never get dropped
+- Red Lab safety box: private network and a read-only gatekeeper
+- Coin review: the main thing to watch is always a real, read risk
+- Smart contract checks: Solidity and Solana programs
+- Project review: one game claim never zeroes the claims part
+- Coin review: polite Robinhood Chain reads and launchpad contract powers
+- Coin review: read busy Solana launches with small reads
+- Coin review: biggest risk by weight, product words, repos and dust pools
+- Coin review: shared launch wallets, pool accounts and dev history read right
+- Red Lab: Airlock private copy for the AI
+
+### Dec 13, 2026
+
+- Coin review: holders, age, past coins and 12 new golden coins (set 2)
+- Coin review: product sites, tokenized stocks and consistent summaries (set 2)
+- Coin review: Robinhood launchpads, locks and launch numbers (set 2)
+- Project review: fair on BONK, look-alike names warn instead of cap
+- Red Lab gate and model link: own code only, copies only, a second yes when your AI is not on this computer
+- Coin review: each review agrees with itself (six-coin round 2)
+
+### Dec 12, 2026
+
+- Site motion: phone header tucks away, results land in order
+- Launch ready: $SIGHT switch, share picture, Terms and Privacy, SEO
+- Builders: What's next matches what ships
+- Check tab: say each thing once
+- Golden set: the six acceptance coins run as a test
+- Project review: fair verdicts on real projects like BONK
+- Coin review: Solana launchpads named from the address, no false serial rugger
+- Coin review: BNB Flap and Robinhood Pons coins read in full from the address
+- White paper: matches what's live, all 7 chains, plain words
+- Project review: score, claims checks, app tests, review page, bot card, X reader dry run
+- Site copy: drop free and no sign-up claims, red to amber, tidy chain row on phones
+- Coin review: Flap, Torch, Jupiter Studio, BNB buyers, HyperEVM and Elysium dev moves, Ethereum routes
+- Project review v0: one link in, every linked piece checked
+
+### Dec 11, 2026
+
+- Fix: Builders hero card was hidden by the Coin review honeycomb's styles
+- GitHub check: stop calling big older repos a copy (Uniswap v3-core scored 35)
+- GitHub check page: paste a repo, see the score, what runs before you clone, and every read
+- Coin review: four wording fixes seen on PEPE
+- Release: Coin review rebuild, Builders holo hero and How it works, GitHub account audit
+
+### Dec 10, 2026
+
+- Coin review: name Binance's own published wallets on Ethereum and BNB Chain
+- Coin review: only wallets made within an hour of launch count as brand new
+- Coin review: read launch buyers and wallet funding on Base and Ethereum
+- Coin review: set exchange wallets apart from big holders on EVM chains
+- Site scan: old domain near its renewal date is a low note, not 'expires'
+- Coin review: a social page listed as the website is not a borrowed site
+- Coin review: owner-only switches read as dead once the owner is gone
+- Coin review: 180-day high, not peak, for older coins
+- Coin review: launchpad page is not a borrowed site; 1 source plural
 
 ### Dec 9, 2026
 
+- GitHub check route: one call runs the whole check, with known holes and package downloads
+- Coin review: a dev move too small to round shows as a tiny amount, never 0%
+- GitHub check: plain lines, a score and a label from one GitHub read
+- Coin review: the top numbers never show a guess as a fact
+- Coin review: answer first, six key numbers, market numbers and a top 10 holders table
+- Coin review: RugCheck as a labeled backup, the dev's full holdings, past coins' peak, hold times
+- Site check: what it does in plain words, coin address match, Telegram and Discord check, claims check
+- App band: Molten flow, lava flowing through the honeycomb gaps
+- Coin review: reads the coin's own site, docs and audit links without false findings
+- Message check: what to do if you already clicked, signed or paid
+- Site check: catch near-miss copies of well-known brand addresses
+- Coin review: an AI paragraph when a key is set, with a monthly cap and plain sentences when not
+- Coin review: Base launchpads like Clanker and Zora
+- Coin review: Elysium and HyperEVM coins, with Montra launches
+- Coin review: Robinhood, Base and Ethereum dev moves, Torch launches and Uniswap v4 pools
+- Coin review: Etchy tokens and the coins launched on Etchy
+- Coin review: reads Meteora launchpad coins and their curves
+- Coin review: fixes for 10 wrong facts found on real coins, plus Robinhood burns and the main pool row
+- Coin review: dev moves, launch bundles, dev history, money paths and odd activity on Solana
+- Coin review: try a coin with a burner wallet made in your browser, never funded
+- Coin review: the dev, what they and their wallets hold, and what is locked until when
+- GitHub reader: one capped pass over a public repo for the GitHub check
+- Before you clone: find what in a repo runs code on open, install or test
+- X bot: practice run that reads tags, looks up the coin and writes the reply it would post, with limits and X's rules; never posts
 - Speed and Lookback: big split ChatGPT exports read, tab pages never wait on a cold start, fonts load sooner
 - Builder tools: the project scan reads Firebase rules, leak check and owner proof fixes, scan twice as fast
 - Message tools: catch 25 more crypto scams, Talk shield stops flagging everyday messages, tool and add-on check fixes
