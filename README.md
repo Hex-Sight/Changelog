@@ -4,10 +4,26 @@
 
 ---
 
-569 changes merged between Nov 12 and Dec 22, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+585 changes merged between Nov 12 and Dec 22, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
 
 ### Dec 22, 2026
 
+- Show the contract address in each page's plain HTML
+- White paper: the live token row sits under Now, not Later
+- Token launch switch: Robinhood Chain, address pasted at launch
+- Read the dev's share from the chain, never an old listing number
+- Coin review: a dev's sale stays on the page when the explorer is busy
+- A shared coin link shows the real result, with its own picture, Post to X and Save picture
+- Say what moved since your last coin check, and list your recent coins
+- Coin card opens with the coin's logo, name, launchpad, age and holders, and says why there is no score
+- One logo everywhere: the blue 3D hexagon on the site, tab, VPN page and link pictures
+- Site check: too little read is said as that, not "Slow down" above "No red flags"
+- Pons curve: "ETH raised" is only said when the curve collects ETH
+- Coin review: a dev read that worked is kept for 10 minutes, and no dev score without a dev read
+- Coin review: a coin in its first day can be "Too new to score", never "Red flags" for being new
+- New coin: a sell test that is not ready says so, not "No market to sell into yet"
+- New coin: no more "No wallet holds this coin yet" while its holders are on the list
+- Pool lock: the Pons instant launch locker counts as locked, its code was read
 - Stop the dead ends in the check box, Project review and the wallet page
 - Keep the result when someone presses Back
 - Project review is in the Tools menu, the All tools list and the site map
