@@ -4,10 +4,23 @@
 
 ---
 
-616 changes merged between Nov 12 and Dec 23, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+629 changes merged between Nov 12 and Dec 23, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
 
 ### Dec 23, 2026
 
+- Coin review: say when a big wallet shows no ETH ever coming in
+- Coin review: read the dev's moves from the explorer's newer lists on Robinhood Chain
+- Coin review: find who first paid the big wallets on far more Robinhood Chain coins
+- Cloud test for the HexSight app on real Windows and Mac computers
+- VPN servers: let people out only to web pages, with a limit per person
+- VPN: an open beta that needs one press, with limits and an off switch
+- Token access: a reusable check for who holds enough SIGHT, off by default
+- Terms and Privacy: cover the VPN, its apps, abuse and what is kept
+- VPN page test: the first Windows download is paused
+- VPN page: pause the old Windows download
+- Compare: a shorter pool money note, so a phone shows all of it
+- Wallet request reader: read swaps through Uniswap's Universal Router
+- Coin page and Compare: show the pool lock HexSight read, whose locker holds coins, and honest pool totals
 - Compare coins: two coin reviews side by side
 - Lock dates: read Titan Locker and UNCX beside HoodLock on Robinhood Chain
 - Robinhood Chain decoder: a swap paid in ETH reads as a swap
