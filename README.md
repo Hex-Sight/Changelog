@@ -4,7 +4,15 @@
 
 ---
 
-611 changes merged between Nov 12 and Dec 22, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+616 changes merged between Nov 12 and Dec 23, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+
+### Dec 23, 2026
+
+- Compare coins: two coin reviews side by side
+- Lock dates: read Titan Locker and UNCX beside HoodLock on Robinhood Chain
+- Robinhood Chain decoder: a swap paid in ETH reads as a swap
+- Site check: the score names the real reason it is held down
+- Every check: the line on what was read now agrees with the page below it
 
 ### Dec 22, 2026
 
