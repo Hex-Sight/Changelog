@@ -4,10 +4,18 @@
 
 ---
 
-603 changes merged between Nov 12 and Dec 22, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+611 changes merged between Nov 12 and Dec 22, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
 
 ### Dec 22, 2026
 
+- Site check: find the project's own app behind an icon button
+- AI permissions: rate home folder and whole computer access as high risk
+- What am I signing: read common Solana requests
+- What am I signing: a danger always leads the page
+- Every check says in one line what it read and what it did not
+- Coin review: read a Pons coin's own words and links from its contract
+- Hijacked package list: up to December 2026, with its date shown
+- Launch wallet request reviews, Robinhood Chain decoding and AI permission checks
 - Windows VPN app: keep video-call traffic from going around the VPN
 - Site age: ask the registries for .io, .ag, .co and others
 - GitHub checks: follow a project that moved to a new address
