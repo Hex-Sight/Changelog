@@ -4,10 +4,28 @@
 
 ---
 
-585 changes merged between Nov 12 and Dec 22, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+603 changes merged between Nov 12 and Dec 22, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
 
 ### Dec 22, 2026
 
+- Windows VPN app: keep video-call traffic from going around the VPN
+- Site age: ask the registries for .io, .ag, .co and others
+- GitHub checks: follow a project that moved to a new address
+- Claims: a site that says "no staking" does not promise staking
+- Code scan: name files that would not open
+- Owner checks: see server actions that change a record by id
+- Commit guard: check the copy being committed
+- Find Telegram, Discord, RPC link and named secrets
+- Stop four small places from saying more than was read
+- GitHub check: "slow down" is not "500 people"
+- Copycat check: a read that failed is not a finding
+- Site check: what was not read is no longer told as a fact
+- Project review: an app link that is gone or refused never "loads"
+- Hold when a site hides its own scripts from the check
+- Try the chain's node again for the dev's sales when it is busy
+- Read an AI agent button as a label, not a promise
+- Measure a coin on its launch curve by the curve, not by a tiny side pool
+- Offer the Mac app on the VPN page
 - Show the contract address in each page's plain HTML
 - White paper: the live token row sits under Now, not Later
 - Token launch switch: Robinhood Chain, address pasted at launch
