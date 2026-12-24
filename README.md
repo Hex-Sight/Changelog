@@ -4,10 +4,18 @@
 
 ---
 
-629 changes merged between Nov 12 and Dec 23, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
+637 changes merged between Nov 12 and Dec 23, 2026. The source is private; this is the public record of the work. Dates are US Eastern time.
 
 ### Dec 23, 2026
 
+- List check: show the quantum answer on phones
+- Next.js holes: stop counting holes closed on an earlier line
+- Wallet request reader: read a router call with no chain ID, and give a share its size
+- Next.js holes: read Next.js's own notices, and never call an empty list good news
+- List check: read short names where they forward, and show quantum for one site
+- Wallet chat: show the real difference between look-alike addresses
+- Coin review: a half-read page recovers by itself
+- Coin review: lines that contradicted each other now agree
 - Coin review: say when a big wallet shows no ETH ever coming in
 - Coin review: read the dev's moves from the explorer's newer lists on Robinhood Chain
 - Coin review: find who first paid the big wallets on far more Robinhood Chain coins
